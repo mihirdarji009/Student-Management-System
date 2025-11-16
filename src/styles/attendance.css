@@ -1,0 +1,122 @@
+.attendance-page {
+  padding: 25px;
+  animation: fadeIn 0.4s;
+}
+
+.attendance-page h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+/* Form */
+.attendance-form {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.attendance-form input,
+.attendance-form select {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d6d9e2;
+  font-size: 14px;
+}
+
+.attendance-form input:focus,
+.attendance-form select:focus {
+  outline: none;
+  border-color: #2a5bff;
+}
+
+.add-btn, .save-btn {
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: none;
+  background: #2a5bff;
+  color: white;
+  font-size: 14px;
+}
+
+.add-btn:hover,
+.save-btn:hover {
+  background: #003ed0;
+}
+
+/* Table */
+.attendance-table table {
+  width: 100%;
+  background: white;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.attendance-table th {
+  background: #2a5bff;
+  color: white;
+  padding: 14px;
+}
+
+.attendance-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.attendance-table tr:hover td {
+  background: #f4f7ff;
+}
+
+/* Status Badge */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.present {
+  background: #dff7e6;
+  color: #0f9d58;
+}
+
+.absent {
+  background: #ffe0e0;
+  color: #d83333;
+}
+
+/* Buttons */
+.edit-btn {
+  padding: 6px 12px;
+  background: #e3e9ff;
+  color: #2a5bff;
+  border-radius: 8px;
+  border: none;
+  margin-right: 6px;
+}
+
+.edit-btn:hover {
+  background: #d6deff;
+}
+
+.delete-btn {
+  padding: 6px 12px;
+  background: #ffe1e1;
+  color: #d63333;
+  border-radius: 8px;
+  border: none;
+}
+
+.delete-btn:hover {
+  background: #ffcccc;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,183 @@
+/* ------------------------------
+   PAGE BASE
+-------------------------------*/
+.result-page {
+  padding: 25px;
+  animation: fadeIn 0.35s ease-in-out;
+}
+
+.result-page h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1d1d2f;
+  margin-bottom: 25px;
+}
+
+/* ------------------------------
+   CARD
+-------------------------------*/
+.result-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+  border: 1px solid #edf0f7;
+}
+
+/* Header */
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.result-header h3 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.download-btn {
+  padding: 10px 18px;
+  background: #2a5bff;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.download-btn:hover {
+  background: #003ed0;
+}
+
+/* ------------------------------
+   TABLE
+-------------------------------*/
+.result-table {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.result-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.result-table th {
+  background: #2a5bff;
+  color: #fff;
+  padding: 14px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.result-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e7e7e7;
+  font-size: 14px;
+}
+
+.result-table tr:hover td {
+  background: #f3f7ff;
+}
+
+/* ------------------------------
+   GRADE BADGES
+-------------------------------*/
+.grade-badge {
+  padding: 6px 14px;
+  border-radius: 22px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.grade-a {
+  background: #dff7e6;
+  color: #0f9d58;
+  border: 1px solid #aee5c1;
+}
+
+.grade-b {
+  background: #ebf2ff;
+  color: #2a5bff;
+  border: 1px solid #bfd2ff;
+}
+
+.grade-c {
+  background: #fff4d6;
+  color: #d69200;
+  border: 1px solid #f5cd77;
+}
+
+.grade-f {
+  background: #ffe0e0;
+  color: #e63b3a;
+  border: 1px solid #ffb6b6;
+}
+
+/* ------------------------------
+   INPUT FOR EDIT MODE
+-------------------------------*/
+.edit-input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  width: 80px;
+  border: 1px solid #d6d9e2;
+  font-size: 14px;
+}
+
+/* ------------------------------
+   ACTION BUTTONS
+-------------------------------*/
+
+.edit-btn,
+.save-btn,
+.delete-btn {
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  margin-right: 6px;
+  cursor: pointer;
+  border: none;
+  transition: 0.25s;
+}
+
+/* Edit */
+.edit-btn {
+  background: #e3e9ff;
+  color: #2a5bff;
+}
+
+.edit-btn:hover {
+  background: #d2dcff;
+}
+
+/* Save */
+.save-btn {
+  background: #2a5bff;
+  color: #fff;
+}
+
+.save-btn:hover {
+  background: #003ed0;
+}
+
+/* Delete */
+.delete-btn {
+  background: #ffe1e1;
+  color: #d83333;
+}
+
+.delete-btn:hover {
+  background: #ffcccc;
+}
+
+/* ------------------------------
+   FADE ANIMATION
+-------------------------------*/
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

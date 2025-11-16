@@ -1,0 +1,101 @@
+.students-page {
+  padding: 25px;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.students-page h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+/* Form Box */
+.student-form {
+  background: #fff;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.student-form input {
+  padding: 12px 14px;
+  border: 1px solid #d6d9e2;
+  border-radius: 10px;
+  font-size: 14px;
+  width: 20%;
+}
+
+.student-form input:focus {
+  outline: none;
+  border-color: #2a5bff;
+}
+
+.add-btn, .save-btn {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #2a5bff;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-btn:hover,
+.save-btn:hover {
+  background: #003ed0;
+}
+
+/* Table */
+.student-table table {
+  width: 100%;
+  background: white;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.student-table th {
+  background: #2a5bff;
+  color: white;
+  padding: 14px;
+  font-size: 15px;
+}
+
+.student-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.student-table tr:hover td {
+  background: #f4f7ff;
+}
+
+/* Buttons */
+.edit-btn {
+  padding: 6px 12px;
+  background: #e4eaff;
+  color: #2a5bff;
+  border-radius: 8px;
+  border: none;
+  margin-right: 6px;
+}
+
+.delete-btn {
+  padding: 6px 12px;
+  background: #ffe1e1;
+  color: #d63333;
+  border-radius: 8px;
+  border: none;
+}
+
+.delete-btn:hover { background: #ffcccc; }
+.edit-btn:hover { background: #d6deff; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}

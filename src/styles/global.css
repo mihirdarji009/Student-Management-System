@@ -1,0 +1,121 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6fa;
+  color: #1a1a1a;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* PAGE WRAPPER */
+.page {
+  padding: 30px 40px;
+  min-height: calc(100vh - 70px);
+}
+
+/* GLOBAL CARD */
+.card {
+  background: #fff;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0 16px;
+  border: 1px solid #d5d8df;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+input:focus, select:focus {
+  border-color: #005ae0;
+  box-shadow: 0 0 6px rgba(0, 90, 224, 0.3);
+  outline: none;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  color: #fff;
+  background: #0060df;
+}
+
+.btn:hover {
+  background: #004cbc;
+}
+
+.btn-edit {
+  background: #009f67;
+}
+
+.btn-edit:hover {
+  background: #007c52;
+}
+
+.btn-danger {
+  background: #d63c38;
+}
+
+.btn-danger:hover {
+  background: #b6312f;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+table th {
+  padding: 14px;
+  background: #0060df;
+  color: white;
+  font-size: 15px;
+  text-align: left;
+}
+
+table td {
+  padding: 12px 14px;
+  font-size: 14px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+tr:hover {
+  background: #f1f6ff;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #bfc4d1;
+  border-radius: 10px;
+}
